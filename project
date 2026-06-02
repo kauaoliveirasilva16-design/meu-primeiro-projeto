@@ -1,0 +1,49 @@
+<section class="mural-container">
+  
+  <!-- Cartão de Notícia 1 -->
+  <div class="cartao-container">
+    <div class="carta-interno">
+      
+      <!-- Frente -->
+      <div class="carta-face carta-frente">
+        <small class="tag-categoria">Educação</small>
+        <h3 class="titulo-noticia">Feira de Ciências 2026</h3>
+        <p class="descricao-curta">Confira os projetos inovadores que nossos alunos prepararam para este ano.</p>
+        <small class="instrucao-giro">Passe o mouse para ver os detalhes...</small>
+      </div>
+      
+      <!-- Verso -->
+      <div class="carta-face cartao-verso">
+        <small class="tag-cronograma">Cronograma</small>
+        <h3 class="titulo-noticia">Horários e Locais</h3>
+        <p class="descricao-detalhada">Abertura às 08h no ginásio principal. Premiação dos melhores projetos às 16h no auditório.</p>
+        <small class="data-postagem">Postado há 2 horas</small>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Cartão de Notícia 2 -->
+  <div class="cartao-container">
+    <div class="carta-interno">
+      
+      <!-- Frente -->
+      <div class="carta-face carta-frente">
+        <small class="tag-categoria">Esportes</small>
+        <h3 class="titulo-noticia">Interclasses de Inverno</h3>
+        <p class="descricao-curta">As inscrições para os times de futsal, vôlei e basquete já estão abertas.</p>
+        <small class="instrucao-giro">Passe o mouse para ver os detalhes...</small>
+      </div>
+      
+      <!-- Verso -->
+      <div class="carta-face cartao-verso">
+        <small class="tag-cronograma">Inscrições</small>
+        <h3 class="titulo-noticia">Prazo Final</h3>
+        <p class="descricao-detalhada">Procure a secretaria de esportes até a próxima sexta-feira para entregar a ficha preenchida.</p>
+        <small class="data-postagem">Postado ontem</small>
+      </div>
+
+    </div>
+  </div>
+
+</section>
